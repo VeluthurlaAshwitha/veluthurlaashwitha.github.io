@@ -32,7 +32,7 @@ export const personalDetails = {
   name: "Veluthurla Ashwitha",
   tagline: "I build things for web",
   img: profile,
-  about: `I am Veluthurla Ashwitha, a passionate computer science student currently pursuing my B.Tech in Computer Science Engineering at Jain Deemed-to-be University, Bengaluru. With a strong foundation in algorithms, data structures, and software development, I have gained practical experience as a Software Developer Intern at AscendSoft. I specialize in full-stack development using technologies like Node.js, React, JavaScript, and MongoDB, and I enjoy building responsive web applications and machine learning projects. I am committed to continuous learning and innovation, with skills in problem-solving, adaptability, and effective communication.`,
+  about: `I am Veluthurla Ashwitha, a dedicated and enthusiastic computer science student at Jain Deemed-to-be University, Bengaluru, pursuing a B.Tech in Computer Science Engineering. With a strong academic background, including a CGPA of 9.42/10, I have developed a solid foundation in core concepts like algorithms, data structures, computer networks, and operating systems. Driven by my passion for technology and problem-solving, I enjoy working on innovative projects, exploring machine learning, and building responsive web applications. I am always eager to learn new skills and stay updated with the latest advancements in AI, software development, and cloud computing. My goal is to leverage my technical expertise and creativity to develop impactful solutions and contribute to cutting-edge technology.`,
 };
 
 // Enter your Social Media URLs here
